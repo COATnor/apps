@@ -194,15 +194,15 @@ server <- function(input, output) {
     group1$localtime <- group1$`Date & Time [GMT]` + 1 * 60 * 60
 
     # fox names
-    deviceIDs <- c("94416", "94420")
+    deviceIDs <- c("94416", "94420", "92643", "92634")
 
     foxnames <- data.frame(
-      name = c("Roger", "Valeri"),
-      deviceID = c("94416", "94420"),
-      colour = c("cyan", "orange"),
-      deployment = c("2026-11-02T12:00:00", "2025-11-21T21:00:00"),
-      radius = c(4, 4),
-      radiuslast = c(12, 12)
+      name = c("Roger", "Valeri", "Desember", "Várjjatnieida"),
+      deviceID = c("94416", "94420", "92643", "92634"),
+      colour = c("cyan", "orange", "green", "pink"),
+      deployment = c("2026-11-22T15:00:00", "2026-11-21T21:00:00", "2026-12-03T21:00:00", "2026-12-10T23:00:00"),
+      radius = c(4, 4, 4, 4),
+      radiuslast = c(12, 12, 12, 12)
     )
 
     for (i in 1:length(deviceIDs)) {
